@@ -1,0 +1,21 @@
+{
+  "name": "smartproductrecommendationsystem",
+  "version": "1.0.0",
+  "description": "A Smart Product Recommendation System using Graph, Heap, and Sorting algorithms (final project for Algorithms & Structural Foundations).",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "test": "echo \"No test suite specified\" && exit 0"
+  },
+  "keywords": [
+    "algorithms",
+    "data-structures",
+    "graph",
+    "heap",
+    "recommendation-system",
+    "merge-sort"
+  ],
+  "author": "Tamara Reid <tamara.reid2010@gmail.com>",
+  "license": "MIT"
+}
